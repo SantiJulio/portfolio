@@ -537,6 +537,11 @@ nav ul li a:hover {
     background-color: rgba(59, 130, 246, 0.1);
 }
 
+.proyecto-links .btn-link {
+    display: inline-block;
+    margin-top: 0.5rem; 
+}
+
 /* ==========================================================================
    9. SECCIÓN CONTACTO & FOOTER
    ========================================================================== */
